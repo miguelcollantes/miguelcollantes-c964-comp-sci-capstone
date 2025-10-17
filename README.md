@@ -39,10 +39,10 @@ This application trains and evaluates a Random Forest machine learning model to 
 
 ## How to Run
 1. #### Open project directory
-    Navigate and open the `C964_CompSciCapstone/` project directory or locate and open using the terminal (PowerShell):
+    Navigate and open the `miguelcollantes-c964-comp-sci-capstone/` project directory or locate and open using the terminal (PowerShell):
 
     ```powershell
-    cd [file_path]/C964_CompSciCapstone
+    cd [file_path]/miguelcollantes-c964-comp-sci-capstone
     ```
 2. ### Create Virtual Environment
     Create a virtual environment to isolate project dependencies:
